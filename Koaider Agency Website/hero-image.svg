@@ -1,0 +1,83 @@
+<svg width="760" height="880" viewBox="0 0 760 880" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Premium smartphone render">
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6f88d8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#101826" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#949fb0"/>
+      <stop offset="50%" stop-color="#4a5160"/>
+      <stop offset="100%" stop-color="#8e98aa"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111a2c"/>
+      <stop offset="55%" stop-color="#0b101c"/>
+      <stop offset="100%" stop-color="#04070d"/>
+    </linearGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#87a7ff" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#4b629f" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#070a12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe2ef"/>
+      <stop offset="60%" stop-color="#6f7a8e"/>
+      <stop offset="100%" stop-color="#2a3040"/>
+    </linearGradient>
+    <filter id="softShadow" x="-40%" y="-40%" width="180%" height="220%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="26" result="blur"/>
+      <feOffset dy="26"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0   0 0 0 0.58 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <ellipse cx="372" cy="798" rx="220" ry="40" fill="#0b101c" opacity="0.6"/>
+
+  <g transform="translate(58 40) rotate(-16 280 420)" opacity="0.9">
+    <rect x="165" y="52" width="365" height="740" rx="78" fill="#1a2233"/>
+    <rect x="176" y="62" width="343" height="720" rx="72" fill="url(#frame)"/>
+    <rect x="196" y="84" width="303" height="676" rx="58" fill="#0e1523"/>
+
+    <circle cx="246" cy="168" r="52" fill="#1b2230"/>
+    <circle cx="320" cy="150" r="52" fill="#1b2230"/>
+    <circle cx="305" cy="225" r="52" fill="#1b2230"/>
+
+    <circle cx="246" cy="168" r="34" fill="url(#lens)"/>
+    <circle cx="320" cy="150" r="34" fill="url(#lens)"/>
+    <circle cx="305" cy="225" r="34" fill="url(#lens)"/>
+    <circle cx="246" cy="168" r="15" fill="#0d111a"/>
+    <circle cx="320" cy="150" r="15" fill="#0d111a"/>
+    <circle cx="305" cy="225" r="15" fill="#0d111a"/>
+    <circle cx="369" cy="211" r="17" fill="#20283a"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="218" y="38" width="330" height="760" rx="74" fill="#1b2232"/>
+    <rect x="226" y="46" width="314" height="744" rx="70" fill="url(#frame)"/>
+    <rect x="246" y="66" width="274" height="704" rx="56" fill="url(#screen)"/>
+    <rect x="246" y="66" width="274" height="704" rx="56" fill="url(#screenGlow)"/>
+
+    <rect x="337" y="90" width="92" height="9" rx="4.5" fill="#8d98b0" opacity="0.7"/>
+
+    <circle cx="275" cy="122" r="9" fill="#dbe4ff" opacity="0.75"/>
+    <rect x="274" y="128" width="2" height="580" fill="#eef3ff" opacity="0.2"/>
+
+    <rect x="286" y="200" width="194" height="15" rx="7.5" fill="#f8fbff" opacity="0.88"/>
+    <rect x="286" y="228" width="158" height="12" rx="6" fill="#b8c6eb" opacity="0.92"/>
+    <rect x="286" y="252" width="183" height="12" rx="6" fill="#b8c6eb" opacity="0.86"/>
+
+    <rect x="286" y="312" width="150" height="42" rx="12" fill="#89a9ff"/>
+    <rect x="448" y="312" width="32" height="42" rx="12" fill="#203053"/>
+
+    <rect x="286" y="390" width="194" height="196" rx="24" fill="#0e1523" stroke="#2a3a5f" stroke-width="2"/>
+    <rect x="304" y="418" width="156" height="12" rx="6" fill="#90a6db"/>
+    <rect x="304" y="443" width="114" height="10" rx="5" fill="#6f82af"/>
+    <rect x="304" y="500" width="156" height="64" rx="18" fill="#161f31"/>
+  </g>
+
+  <ellipse cx="465" cy="124" rx="88" ry="66" fill="url(#bgGlow)"/>
+</svg>

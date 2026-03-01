@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KOAIDER-WEBSITE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Teko:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="site-body text-slate-900 antialiased">
+    <div class="shape shape-1" aria-hidden="true"></div>
+    <div class="shape shape-2" aria-hidden="true"></div>
+    <div class="shape shape-3" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="site-shell nav-wrap">
+        <a href="#top" class="logo-lockup" aria-label="Go to top">
+          <img src="logo.png" alt="KOAIDER logo" class="logo-image" />
+          <span class="logo-text">KOAIDER</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="primaryNav" class="nav-links" aria-label="Primary">
+          <a href="#about"><span class="nav-label">About</span></a>
+          <a href="#projects"><span class="nav-label">Projects</span></a>
+          <a href="#hire"><span class="nav-label">Hire Us</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="top" class="hero">
+        <div class="site-shell hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">Full-Stack Web Developer</p>
+            <h1 class="hero-title">Pro Websites. Pro WebApps. One <span class="agency-underline">agency</span></h1>
+            <div class="hero-detail">
+              <p class="hero-text">
+                I design premium interfaces and engineer reliable backend architecture.
+                Every project here is built end-to-end for speed, clarity, and scale.
+              </p>
+              <p class="hero-text hero-text-secondary">
+                I handle design direction, frontend development, backend APIs, deployment, and ongoing optimization.
+                One workflow from idea to production.
+              </p>
+              <a href="#projects" class="cta-button">View My Websites</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="transition-divider" aria-hidden="true">
+        <svg class="divider-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,58 C120,18 240,98 360,58 C480,18 600,98 720,58 C840,18 960,98 1080,58 C1200,18 1320,98 1440,58 L1440,120 L0,120 Z"></path>
+        </svg>
+        <div class="scroll-cue">
+          <span class="scroll-chevrons">
+            <i></i>
+            <i></i>
+            <i></i>
+          </span>
+        </div>
+      </div>
+
+      <section id="about" class="section-block section-about">
+        <div class="site-shell about-shell">
+          <div class="about-copy">
+            <h2 class="section-title">What I Do</h2>
+            <p class="section-text">
+              I build websites end-to-end: product direction, visual design, frontend engineering, backend
+              architecture, deployment, and iteration after launch.
+            </p>
+            <p class="section-text">
+              On the frontend, I focus on polished motion, clean information hierarchy, and responsive behavior that
+              feels premium on both desktop and mobile. On the backend, I design APIs, data models, and admin flows
+              that keep projects easy to maintain.
+            </p>
+            <p class="section-text">
+              My goal is simple: ship fast, keep quality high, and build systems that can scale without becoming hard
+              to manage.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section-block section-projects">
+        <div class="site-shell">
+          <div class="projects-head">
+            <h2 class="section-title">Websites I Have Built</h2>
+            <p class="section-text">
+              This is my real client and production work. Explore each project to preview desktop and phone views,
+              see execution quality, and understand how I build complete full-stack experiences.
+            </p>
+          </div>
+
+          <div id="projectBoard" class="project-board" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <div class="hire-transition-divider" aria-hidden="true">
+        <svg class="hire-divider-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,58 C120,18 240,98 360,58 C480,18 600,98 720,58 C840,18 960,98 1080,58 C1200,18 1320,98 1440,58 L1440,120 L0,120 Z"></path>
+        </svg>
+      </div>
+
+      <section id="hire" class="section-block section-hire">
+        <div class="site-shell hire-shell">
+          <p class="hire-kicker">Ready To Work Together</p>
+          <h2 class="section-title hire-section-title">Hire Us</h2>
+          <p class="section-text hire-section-text">
+            Send your project request directly here. Be specific about the website or web app you need, your expected
+            budget, and how we should contact you back.
+          </p>
+          <p class="section-text hire-section-text">
+            Include clear goals, features, style direction, and timeline so we can review your scope fast and send the
+            right next steps.
+          </p>
+
+          <form id="hireForm" class="hire-form" novalidate>
+            <div class="hire-form-grid">
+              <label class="hire-field">
+                <span>Your Name</span>
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label class="hire-field">
+                <span>Your Email</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label class="hire-field">
+                <span>Project Type</span>
+                <input type="text" name="projectType" placeholder="Business website, web app, e-commerce..." required />
+              </label>
+              <label class="hire-field">
+                <span>Budget</span>
+                <input type="text" name="budget" placeholder="Example: $900-$1,500" required />
+              </label>
+              <label class="hire-field hire-field-full">
+                <span>Contact Info</span>
+                <input type="text" name="contactInfo" placeholder="Phone, WhatsApp, Discord, Telegram, etc." required />
+              </label>
+              <label class="hire-field hire-field-full">
+                <span>Project Details</span>
+                <textarea
+                  name="projectBrief"
+                  rows="6"
+                  placeholder="Clearly explain what you want built, required pages/features, preferred style, and your timeline."
+                  required
+                ></textarea>
+              </label>
+            </div>
+
+            <input class="hire-bot-trap" type="text" name="company" autocomplete="off" tabindex="-1" aria-hidden="true" />
+
+            <p class="hire-form-note">
+              Please be clear about the type of website you want, your budget range, and your preferred contact
+              method so we can review quickly.
+            </p>
+
+            <button class="hire-submit-button" type="submit">
+              <span class="hire-submit-main">Send Hire Request</span>
+              <span class="hire-submit-sub">We review every request before replying.</span>
+            </button>
+            <p id="hireStatus" class="hire-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div id="hireToast" class="hire-toast" aria-live="polite" aria-hidden="true">
+          <p class="hire-toast-text">Thanks for reaching out. Our agency will review your request shortly.</p>
+        </div>
+      </section>
+    </main>
+
+    <template id="projectTemplate">
+      <article class="project-card">
+        <button class="project-toggle" type="button" aria-expanded="false">
+          <div class="project-header">
+            <span class="project-board-name"></span>
+            <span class="project-arrow" aria-hidden="true">⌄</span>
+          </div>
+          <h3 class="project-title"></h3>
+          <p class="project-subtitle">Click to open live previews</p>
+        </button>
+
+        <div class="project-panel">
+          <p class="project-description"></p>
+          <div class="preview-grid">
+            <article class="preview-pane preview-pane-desktop">
+              <p class="preview-label">Desktop Preview</p>
+              <div class="preview-screen preview-screen-desktop">
+                <iframe class="preview-frame desktop-frame" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Desktop website preview"></iframe>
+              </div>
+            </article>
+            <article class="preview-pane preview-pane-phone">
+              <p class="preview-label">Phone Preview</p>
+              <div class="preview-screen preview-screen-phone">
+                <iframe class="preview-frame phone-frame" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Phone website preview"></iframe>
+              </div>
+            </article>
+            <div class="preview-action-wrap">
+              <a class="preview-open preview-open-large project-open" target="_blank" rel="noreferrer noopener">
+                <span class="open-word">OPEN</span>
+                <span class="website-word">WEBSITE</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="projects-source.js"></script>
+    <script src="projects-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
